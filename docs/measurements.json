@@ -1,0 +1,71 @@
+{
+  "schema": "command_density.measurements.v1",
+  "encoding": "o200k_base",
+  "source": {
+    "original": "github/spec-kit@f2710f32cf8d1e32fa7fb15f0b08005c118f00a3",
+    "compressed": "Xopoko/spec-kit@12af048a2592a87c805f46e4a0d832ff50f79687",
+    "preset": "Xopoko/spec-kit-preset-command-density@v1.0.0"
+  },
+  "scope": "full command markdown files",
+  "commands": [
+    {
+      "name": "speckit.analyze",
+      "before": 2282,
+      "after": 1854,
+      "reduction_percent": 19
+    },
+    {
+      "name": "speckit.checklist",
+      "before": 4460,
+      "after": 3257,
+      "reduction_percent": 27
+    },
+    {
+      "name": "speckit.clarify",
+      "before": 3638,
+      "after": 2849,
+      "reduction_percent": 22
+    },
+    {
+      "name": "speckit.constitution",
+      "before": 1764,
+      "after": 1309,
+      "reduction_percent": 26
+    },
+    {
+      "name": "speckit.implement",
+      "before": 2810,
+      "after": 2281,
+      "reduction_percent": 19
+    },
+    {
+      "name": "speckit.plan",
+      "before": 1635,
+      "after": 1206,
+      "reduction_percent": 26
+    },
+    {
+      "name": "speckit.specify",
+      "before": 3824,
+      "after": 3016,
+      "reduction_percent": 21
+    },
+    {
+      "name": "speckit.tasks",
+      "before": 2326,
+      "after": 1832,
+      "reduction_percent": 21
+    },
+    {
+      "name": "speckit.taskstoissues",
+      "before": 964,
+      "after": 697,
+      "reduction_percent": 28
+    }
+  ],
+  "total": {
+    "before": 23703,
+    "after": 18301,
+    "reduction_percent": 23
+  }
+}

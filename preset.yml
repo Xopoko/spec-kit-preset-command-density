@@ -1,0 +1,76 @@
+schema_version: "1.0"
+
+preset:
+  id: "command-density"
+  name: "Command Density"
+  version: "1.0.0"
+  description: "Compacts the nine core Spec Kit command prompts while preserving scripts, handoffs, placeholders, and rule structure."
+  author: "Maksim Kudriavtsev"
+  repository: "https://github.com/Xopoko/spec-kit-preset-command-density"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=0.10.3"
+
+provides:
+  templates:
+    - type: "command"
+      name: "speckit.analyze"
+      file: "commands/speckit.analyze.md"
+      description: "Compact analyze command prompt"
+      replaces: "speckit.analyze"
+
+    - type: "command"
+      name: "speckit.checklist"
+      file: "commands/speckit.checklist.md"
+      description: "Compact checklist command prompt"
+      replaces: "speckit.checklist"
+
+    - type: "command"
+      name: "speckit.clarify"
+      file: "commands/speckit.clarify.md"
+      description: "Compact clarify command prompt"
+      replaces: "speckit.clarify"
+
+    - type: "command"
+      name: "speckit.constitution"
+      file: "commands/speckit.constitution.md"
+      description: "Compact constitution command prompt"
+      replaces: "speckit.constitution"
+
+    - type: "command"
+      name: "speckit.implement"
+      file: "commands/speckit.implement.md"
+      description: "Compact implement command prompt"
+      replaces: "speckit.implement"
+
+    - type: "command"
+      name: "speckit.plan"
+      file: "commands/speckit.plan.md"
+      description: "Compact plan command prompt"
+      replaces: "speckit.plan"
+
+    - type: "command"
+      name: "speckit.specify"
+      file: "commands/speckit.specify.md"
+      description: "Compact specify command prompt"
+      replaces: "speckit.specify"
+
+    - type: "command"
+      name: "speckit.tasks"
+      file: "commands/speckit.tasks.md"
+      description: "Compact tasks command prompt"
+      replaces: "speckit.tasks"
+
+    - type: "command"
+      name: "speckit.taskstoissues"
+      file: "commands/speckit.taskstoissues.md"
+      description: "Compact task-to-issues command prompt"
+      replaces: "speckit.taskstoissues"
+
+tags:
+  - "commands"
+  - "tokens"
+  - "compact"
+  - "workflow"
+  - "prompt-density"
